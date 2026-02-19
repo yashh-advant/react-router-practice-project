@@ -1,11 +1,1 @@
-{
-  "events": [
-    {
-      "id": "e1",
-      "title": "A dummy event",
-      "date": "2023-02-22",
-      "image": "https://blog.hubspot.de/hubfs/Germany/Blog_images/Optimize_Marketing%20Events%20DACH%202021.jpg",
-      "description": "Join this amazing event and connect with fellow developers."
-    }
-  ]
-}
+{"events":[{"title":"abcmmo","image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5MO4cPTMP3Ezp_zZxP6zcVfC5nbtCPDQQw&s","date":"2000-01-01","description":"Awesome","id":"0108936a-44c6-4d31-b8cf-f66953f532fd"},{"title":"abcd","image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPdEOKHVsc7ec7YN5WZZ0vd0Vv7hA0VQPVsA&s","date":"2005-01-01","description":"Awesome event!","id":"e65a23f7-eeb9-4ec2-8d9c-f6fb04470e98"},{"id":"e1","title":"A dummy event","date":"2023-02-22","image":"https://blog.hubspot.de/hubfs/Germany/Blog_images/Optimize_Marketing%20Events%20DACH%202021.jpg","description":"Join this amazing event and connect with fellow developers."}]}

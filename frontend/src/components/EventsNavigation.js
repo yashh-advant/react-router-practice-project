@@ -7,7 +7,7 @@ function EventsNavigation() {
       <nav>
         <ul className={classes.list}>
           <li>
-            <NavLink to="/events" className={({ isActive }) => isActive ? classes.active : null}>All Events</NavLink>
+            <NavLink to="/events" className={({ isActive }) => isActive ? classes.active : null} end>All Events</NavLink>
           </li>
           <li>
             <NavLink to="/events/new" className={({ isActive }) => isActive ? classes.active : null}>New Event</NavLink>

@@ -5,7 +5,7 @@ import EventsNavigation from '../components/EventsNavigation'
 function EventLayout() {
     return (
         <>
-            <EventsNavigation/>
+            <EventsNavigation />
             <Outlet />
         </>
     )
